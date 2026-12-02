@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171a1d" />
+    <meta name="description" content="Entenda como funciona um motor de combustão interna: conheça seus componentes e explore, passo a passo, o ciclo de quatro tempos." />
+    <meta name="keywords" content="motor de combustão, componentes do motor, pistão, cilindro, virabrequim, ciclo de quatro tempos" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Motores por Dentro" />
+    <meta property="og:title" content="Motores por Dentro — mecânica explicada" />
+    <meta property="og:description" content="Conheça as peças que transformam a combustão em movimento e explore o ciclo de quatro tempos." />
+    <meta name="twitter:card" content="summary" />
+    <title>Motores por Dentro — mecânica explicada</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#inicio" aria-label="Motores por Dentro — início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M12 7h16v5h-2v13a6 6 0 0 1-12 0V12h-2V7Z" stroke="currentColor" stroke-width="2.5" />
+              <path d="M14 19h12M20 25v8m-7 0h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-name">MOTORES<span> POR DENTRO</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="#entenda">O motor</a>
+          <a href="#componentes">Componentes</a>
+          <a href="#ciclo">4 tempos</a>
+          <a class="nav-cta" href="#ciclo">Explorar o ciclo <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-grid wrap">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> GUIA DE MECÂNICA · MOTORES A COMBUSTÃO</p>
+            <h1 id="hero-title">Da combustão<br />ao <span>movimento.</span></h1>
+            <p class="hero-lede">Um motor parece complexo. Mas, por dentro, é uma sequência precisa de peças que trabalham juntas para transformar combustível em movimento.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#componentes">Conheça as peças <span aria-hidden="true">↓</span></a>
+              <a class="text-link" href="#ciclo">Veja como funciona <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-meta"><span class="meta-line"></span> UMA EXPLICAÇÃO DIRETA, PEÇA POR PEÇA</div>
+          </div>
+
+          <figure class="engine-figure" aria-labelledby="engine-caption">
+            <div class="figure-topline"><span>FIG. 01</span><span>MECANISMO BÁSICO</span></div>
+            <svg class="engine-svg" viewBox="0 0 460 410" role="img" aria-labelledby="engine-title engine-desc">
+              <title id="engine-title">Esquema simplificado de um cilindro e seu conjunto móvel</title>
+              <desc id="engine-desc">Um pistão se move dentro do cilindro e transmite força pela biela ao virabrequim.</desc>
+              <defs>
+                <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1" />
+                </pattern>
+                <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#e1e5e7" />
+                  <stop offset="1" stop-color="#858f95" />
+                </linearGradient>
+              </defs>
+              <rect width="460" height="410" rx="4" fill="url(#grid)" />
+              <path d="M126 43h164v244H126z" fill="#1e2225" stroke="#79838a" stroke-width="2" />
+              <path d="M142 52h132v223H142z" fill="#171a1d" stroke="#343a3e" stroke-width="2" />
+              <path d="M154 38v-13h39v13m30 0v-13h39v13" fill="none" stroke="#f2a900" stroke-width="3" stroke-linecap="round" />
+              <path d="M148 90h-17m17 10h-17m17 10h-17m155-20h17m-17 10h17m-17 10h17" stroke="#8e989e" stroke-width="2" />
+              <g id="piston-assembly" class="piston-assembly">
+                <path d="M153 121h110v57H153z" fill="url(#metal)" stroke="#f5f6f6" stroke-width="2" />
+                <path d="M153 131h110m-110 8h110" stroke="#4d565b" stroke-width="3" />
+                <path d="M166 178h84l-33 93h-18z" fill="#727d83" stroke="#c4cbce" stroke-width="2" />
+                <circle cx="208" cy="184" r="7" fill="#f2a900" />
+              </g>
+              <path d="M168 294h80" stroke="#aab3b8" stroke-width="7" stroke-linecap="round" />
+              <circle cx="278" cy="294" r="31" fill="#22272a" stroke="#f2a900" stroke-width="3" />
+              <circle cx="278" cy="294" r="8" fill="#f2a900" />
+              <path d="m208 271 70 23" stroke="#d4d9dc" stroke-width="9" stroke-linecap="round" />
+              <path d="M310 294h29m-17-10 17 10-17 10" fill="none" stroke="#f2a900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M75 70h41m-41 0 9-7m-9 7 9 7" stroke="#f2a900" stroke-width="2" />
+              <text x="40" y="65" fill="#c8ced1" font-size="11" font-family="sans-serif" letter-spacing="1.5">CILINDRO</text>
+              <path d="M263 150h92m-10-6 10 6-10 6" stroke="#f2a900" stroke-width="2" />
+              <text x="358" y="154" fill="#c8ced1" font-size="11" font-family="sans-serif" letter-spacing="1.5">PISTÃO</text>
+              <path d="M214 237h-75m9-6-9 6 9 6" stroke="#f2a900" stroke-width="2" />
+              <text x="55" y="241" fill="#c8ced1" font-size="11" font-family="sans-serif" letter-spacing="1.5">BIELA</text>
+              <path d="M300 333h64m-10-6 10 6-10 6" stroke="#f2a900" stroke-width="2" />
+              <text x="367" y="337" fill="#c8ced1" font-size="11" font-family="sans-serif" letter-spacing="1.5">VIRABREQUIM</text>
+              <text x="25" y="380" fill="#697278" font-size="10" font-family="sans-serif" letter-spacing="2">ESQUEMA ILUSTRATIVO · SEM ESCALA</text>
+            </svg>
+            <figcaption id="engine-caption"><span class="caption-index">01 /</span> O movimento linear do pistão vira rotação no virabrequim.</figcaption>
+          </figure>
+        </div>
+        <div class="hero-bottom wrap" aria-label="Resumo do ciclo de quatro tempos">
+          <div class="hero-bottom-label">O CICLO DE QUATRO TEMPOS</div>
+          <div class="hero-stat"><strong>04</strong><span>tempos</span></div>
+          <div class="hero-stat"><strong>02</strong><span>voltas do virabrequim</span></div>
+          <div class="hero-stat"><strong>01</strong><span>ciclo completo</span></div>
+        </div>
+      </section>
+
+      <section class="intro-section section-light" id="entenda" aria-labelledby="intro-title">
+        <div class="wrap intro-layout">
+          <div class="section-kicker"><span>01</span><span>O PRINCÍPIO</span></div>
+          <div class="intro-main">
+            <h2 id="intro-title">O que acontece<br />dentro do motor?</h2>
+            <div class="intro-text">
+              <p>Em um motor de combustão interna, a queima do combustível acontece dentro dos cilindros. A energia liberada empurra os pistões; bielas e virabrequim transformam esse vai e vem em rotação, que pode movimentar o veículo.</p>
+              <p>Este guia usa como referência o motor a gasolina de quatro tempos, com ignição por centelha. Motores a diesel seguem outro processo de ignição, embora compartilhem muitos componentes mecânicos.</p>
+            </div>
+          </div>
+          <div class="principle-strip">
+            <div><span class="principle-number">01</span><span>Ar e combustível entram</span></div>
+            <span class="principle-arrow" aria-hidden="true">→</span>
+            <div><span class="principle-number">02</span><span>A mistura é comprimida</span></div>
+            <span class="principle-arrow" aria-hidden="true">→</span>
+            <div><span class="principle-number">03</span><span>A combustão gera força</span></div>
+            <span class="principle-arrow" aria-hidden="true">→</span>
+            <div><span class="principle-number">04</span><span>Os gases são expulsos</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="components-section" id="componentes" aria-labelledby="components-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker section-kicker-dark"><span>02</span><span>POR DENTRO</span></div>
+              <h2 id="components-title">Peças que fazem<br />o motor acontecer.</h2>
+            </div>
+            <div class="components-tools">
+              <label class="search-label" for="component-search">ENCONTRE UMA PEÇA</label>
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
+                <input id="component-search" type="search" placeholder="Ex.: pistão" autocomplete="off" />
+              </div>
+            </div>
+          </div>
+
+          <div class="components-grid" id="components-grid">
+            <article class="component-card" data-component="bloco cilindros estrutura">
+              <span class="component-number">01</span><span class="component-icon" aria-hidden="true">▦</span>
+              <h3>Bloco e cilindros</h3><p>O bloco é a estrutura principal do motor. Dentro dos cilindros, os pistões se deslocam para cima e para baixo.</p>
+              <span class="component-tag">ESTRUTURA</span>
+            </article>
+            <article class="component-card" data-component="pistão piston pistoes">
+              <span class="component-number">02</span><span class="component-icon" aria-hidden="true">↕</span>
+              <h3>Pistões</h3><p>Recebem a pressão da combustão e transmitem força às bielas. Seu movimento alternado inicia a conversão de energia.</p>
+              <span class="component-tag">MOVIMENTO</span>
+            </article>
+            <article class="component-card" data-component="anéis aneis vedação vedacao">
+              <span class="component-number">03</span><span class="component-icon" aria-hidden="true">◎</span>
+              <h3>Anéis do pistão</h3><p>Vedam o espaço entre pistão e cilindro, ajudam a controlar o óleo e mantêm a compressão dentro da câmara.</p>
+              <span class="component-tag">VEDAÇÃO</span>
+            </article>
+            <article class="component-card" data-component="biela bielas">
+              <span class="component-number">04</span><span class="component-icon" aria-hidden="true">⟋</span>
+              <h3>Bielas</h3><p>Conectam os pistões ao virabrequim e transferem a força entre o movimento linear e o movimento giratório.</p>
+              <span class="component-tag">TRANSMISSÃO</span>
+            </article>
+            <article class="component-card" data-component="virabrequim eixo manivela">
+              <span class="component-number">05</span><span class="component-icon" aria-hidden="true">⟳</span>
+              <h3>Virabrequim</h3><p>Transforma o deslocamento das bielas em rotação contínua e envia esse movimento ao sistema de transmissão.</p>
+              <span class="component-tag">ROTAÇÃO</span>
+            </article>
+            <article class="component-card" data-component="válvulas valvulas comando admissão escape">
+              <span class="component-number">06</span><span class="component-icon" aria-hidden="true">⇅</span>
+              <h3>Válvulas e comando</h3><p>Abrem e fecham as passagens de admissão e escape no momento correto, sincronizadas com o movimento do motor.</p>
+              <span class="component-tag">SINCRONISMO</span>
+            </article>
+            <article class="component-card" data-component="vela ignição ignicao centelha">
+              <span class="component-number">07</span><span class="component-icon" aria-hidden="true">ϟ</span>
+              <h3>Vela de ignição</h3><p>Nos motores a gasolina, produz a centelha que inicia a combustão da mistura comprimida dentro do cilindro.</p>
+              <span class="component-tag">IGNIÇÃO</span>
+            </article>
+            <article class="component-card" data-component="lubrificação lubrificacao óleo oleo bomba">
+              <span class="component-number">08</span><span class="component-icon" aria-hidden="true">◉</span>
+              <h3>Sistema de lubrificação</h3><p>Leva óleo às partes móveis para reduzir o atrito, ajudar no controle da temperatura e diminuir o desgaste.</p>
+              <span class="component-tag">PROTEÇÃO</span>
+            </article>
+          </div>
+          <p class="search-empty" id="search-empty" hidden>Nenhuma peça encontrada. Tente outro nome.</p>
+          <p class="section-footnote"><span aria-hidden="true">i</span> A configuração e a quantidade de peças variam conforme o projeto do motor.</p>
+        </div>
+      </section>
+
+      <section class="cycle-section" id="ciclo" aria-labelledby="cycle-title">
+        <div class="wrap cycle-layout">
+          <div class="cycle-copy">
+            <div class="section-kicker"><span>03</span><span>EM MOVIMENTO</span></div>
+            <h2 id="cycle-title">Quatro tempos.<br /><span>Um ciclo completo.</span></h2>
+            <p class="cycle-intro">Selecione uma etapa e acompanhe o que ocorre dentro do cilindro. Cada tempo corresponde a meia volta do virabrequim.</p>
+            <div class="phase-selector" role="group" aria-label="Selecione uma etapa do ciclo">
+              <button class="phase-button is-active" type="button" data-phase="0" aria-pressed="true"><span>01</span>Admissão</button>
+              <button class="phase-button" type="button" data-phase="1" aria-pressed="false"><span>02</span>Compressão</button>
+              <button class="phase-button" type="button" data-phase="2" aria-pressed="false"><span>03</span>Combustão</button>
+              <button class="phase-button" type="button" data-phase="3" aria-pressed="false"><span>04</span>Escape</button>
+            </div>
+            <div class="phase-detail" aria-live="polite" aria-atomic="true">
+              <div class="phase-detail-top"><span id="phase-count">ETAPA 01 / 04</span><span class="phase-rule"></span></div>
+              <h3 id="phase-name">Admissão</h3>
+              <p id="phase-description">O pistão desce. A válvula de admissão abre e a mistura de ar e combustível entra no cilindro.</p>
+            </div>
+            <div class="phase-controls">
+              <button class="control-button" type="button" id="phase-prev" aria-label="Etapa anterior">←</button>
+              <button class="control-button" type="button" id="phase-next" aria-label="Próxima etapa">→</button>
+              <span id="phase-direction">PISTÃO DESCENDO</span>
+            </div>
+          </div>
+
+          <div class="cycle-visual" id="cycle-visual" data-phase="0">
+            <div class="visual-header"><span>CÂMARA DE COMBUSTÃO</span><span id="visual-phase">01 — ADMISSÃO</span></div>
+            <svg class="cycle-svg" viewBox="0 0 460 420" role="img" aria-labelledby="cycle-svg-title cycle-svg-desc">
+              <title id="cycle-svg-title">Animação esquemática do ciclo de quatro tempos</title>
+              <desc id="cycle-svg-desc">O pistão se desloca dentro do cilindro enquanto as válvulas de admissão e escape abrem em etapas diferentes.</desc>
+              <defs><pattern id="cycle-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#ffffff" stroke-opacity=".05" /></pattern></defs>
+              <rect width="460" height="420" fill="url(#cycle-grid)" />
+              <path d="M126 66h206v242H126z" fill="#1e2225" stroke="#7e898f" stroke-width="2" />
+              <path d="M144 77h170v218H144z" fill="#171a1d" stroke="#3d454a" stroke-width="2" />
+              <path d="M174 42v35m-14-35h28M272 42v35m-14-35h28" stroke="#abb4b9" stroke-width="5" stroke-linecap="round" />
+              <path class="valve valve-intake is-open" d="M174 77v22" stroke="#f2a900" stroke-width="5" stroke-linecap="round" />
+              <path class="valve valve-exhaust" d="M272 77v22" stroke="#f2a900" stroke-width="5" stroke-linecap="round" />
+              <path d="M193 54 199 71h-12z" fill="#e8edf0" />
+              <g class="intake-flow" fill="none" stroke="#5fc2d2" stroke-width="3" stroke-linecap="round"><path d="M159 44v25m-6-7 6 7 6-7" /><path d="M174 44v25m-6-7 6 7 6-7" /></g>
+              <g class="exhaust-flow" fill="none" stroke="#f08258" stroke-width="3" stroke-linecap="round"><path d="M272 96v-28m-6 7 6-7 6 7" /><path d="M288 96v-28m-6 7 6-7 6 7" /></g>
+              <g id="cycle-piston" class="cycle-piston" transform="translate(0 60)">
+                <path d="M154 134h150v54H154z" fill="#c1c9cd" stroke="#f3f5f6" stroke-width="2" />
+                <path d="M154 145h150m-150 8h150" stroke="#69747a" stroke-width="3" />
+                <path d="M179 188h100l-39 85h-22z" fill="#758087" stroke="#c5cccf" stroke-width="2" />
+                <circle cx="229" cy="193" r="7" fill="#f2a900" />
+              </g>
+              <g class="spark-flash"><path d="m194 91 14 18-9 2 11 17-23-22 9-2z" fill="#f2a900" /><circle cx="198" cy="108" r="30" fill="none" stroke="#f2a900" stroke-opacity=".4" stroke-width="2" /></g>
+              <path d="M150 314h158" stroke="#9ba5aa" stroke-width="7" stroke-linecap="round" />
+              <circle cx="229" cy="314" r="29" fill="#202528" stroke="#f2a900" stroke-width="3" />
+              <circle cx="229" cy="314" r="7" fill="#f2a900" />
+              <path d="m229 284 0 30" stroke="#d1d7da" stroke-width="8" stroke-linecap="round" />
+              <text x="53" y="111" fill="#6e7a80" font-size="10" font-family="sans-serif" letter-spacing="1.5">VÁLVULA DE</text><text x="53" y="126" fill="#c5cdd1" font-size="10" font-family="sans-serif" letter-spacing="1.5">ADMISSÃO</text>
+              <text x="316" y="111" fill="#6e7a80" font-size="10" font-family="sans-serif" letter-spacing="1.5">VÁLVULA DE</text><text x="316" y="126" fill="#c5cdd1" font-size="10" font-family="sans-serif" letter-spacing="1.5">ESCAPE</text>
+              <path d="M53 136h77m-9-5 9 5-9 5m186-5h70m-9-5 9 5-9 5" fill="none" stroke="#59646a" stroke-width="1.5" />
+              <text x="28" y="390" fill="#737e84" font-size="10" font-family="sans-serif" letter-spacing="1.6">MOVIMENTO SIMPLIFICADO · CICLO OTTO</text>
+            </svg>
+            <div class="visual-legend"><span><i class="legend-dot intake"></i> AR + COMBUSTÍVEL</span><span><i class="legend-dot exhaust"></i> GASES DE ESCAPE</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="takeaway-section" aria-label="Resumo">
+        <div class="wrap takeaway-inner"><span class="takeaway-mark" aria-hidden="true">✳</span><p>O segredo não está em uma peça isolada.<br /><strong>Está no tempo certo de cada uma.</strong></p><a href="#inicio" class="back-top">VOLTAR AO TOPO <span aria-hidden="true">↑</span></a></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M12 7h16v5h-2v13a6 6 0 0 1-12 0V12h-2V7Z" stroke="currentColor" stroke-width="2.5" /><path d="M14 19h12M20 25v8m-7 0h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /></svg></span><span class="brand-name">MOTORES<span> POR DENTRO</span></span></a><p>Um guia visual para entender a mecânica por trás do movimento.</p><span class="footer-copy">© <span id="current-year"></span> · CONTEÚDO EDUCATIVO</span></div>
+    </footer>
+  </body>
+</html>
